@@ -1,0 +1,18 @@
+{
+  "testimonials": {
+    "fields": ["name", "designation", "company", "quote", "photo", "sortOrder"]
+  },
+  "mediaGallery": {
+    "fields": ["title", "slug", "images", "category", "caption"]
+  },
+  "homePageSections": {
+    "type": "singleType",
+    "fields": ["heroSlides", "aboutOverview", "stats", "solutions", "plants", "esgBlocks", "leadershipMessage", "certifications", "contactCta"]
+  },
+  "esgData": {
+    "fields": ["metric", "value", "suffix", "description", "reportingYear"]
+  },
+  "certifications": {
+    "fields": ["title", "issuer", "certificateFile", "validFrom", "validUntil", "description"]
+  }
+}

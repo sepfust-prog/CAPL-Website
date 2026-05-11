@@ -1,0 +1,20 @@
+{
+  "kind": "collectionType",
+  "collectionName": "articles",
+  "info": { "singularName": "article", "pluralName": "articles", "displayName": "Article" },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "title", "required": true },
+    "featuredImage": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "shortDescription": { "type": "text" },
+    "richContent": { "type": "blocks" },
+    "category": { "type": "enumeration", "enum": ["Industry Insights", "Sustainability", "Government Policies", "Ethanol Market", "Agriculture & Biofuel"] },
+    "tags": { "type": "json" },
+    "seoMetaTitle": { "type": "string" },
+    "seoDescription": { "type": "text" },
+    "author": { "type": "string" },
+    "publishDate": { "type": "date" },
+    "featured": { "type": "boolean", "default": false }
+  }
+}

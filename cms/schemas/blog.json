@@ -1,0 +1,20 @@
+{
+  "kind": "collectionType",
+  "collectionName": "blogs",
+  "info": { "singularName": "blog", "pluralName": "blogs", "displayName": "Blog" },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "title", "required": true },
+    "featuredImage": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "shortDescription": { "type": "text" },
+    "richContent": { "type": "blocks" },
+    "category": { "type": "enumeration", "enum": ["Biofuel", "Sustainability", "Manufacturing", "Corporate"] },
+    "tags": { "type": "json" },
+    "seoMetaTitle": { "type": "string" },
+    "seoDescription": { "type": "text" },
+    "author": { "type": "string" },
+    "publishDate": { "type": "date" },
+    "featured": { "type": "boolean", "default": false }
+  }
+}

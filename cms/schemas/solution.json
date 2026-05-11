@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "solutions",
+  "info": { "singularName": "solution", "pluralName": "solutions", "displayName": "Solution" },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "title", "required": true },
+    "banner": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "summary": { "type": "text" },
+    "richContent": { "type": "blocks" },
+    "processSteps": { "type": "json" },
+    "benefits": { "type": "json" },
+    "brochure": { "type": "media", "multiple": false, "allowedTypes": ["files"] },
+    "seoMetaTitle": { "type": "string" },
+    "seoDescription": { "type": "text" }
+  }
+}

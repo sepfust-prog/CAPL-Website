@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  scroll-behavior: smooth;
+  --warm-white: #fbfaf4;
+  --forest: #043d2f;
+  --biofuel: #4f9a45;
+  --amber: #caa25a;
+  --charcoal: #14251f;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-[#fbfaf4] text-graphite antialiased dark:bg-brand-navy-dark dark:text-forest-50;
+  text-rendering: optimizeLegibility;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+::selection {
+  @apply bg-brand-gold text-brand-navy-dark;
+}
+
+.section-shell {
+  @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10;
+}
+
+.editorial-shell {
+  @apply mx-auto w-full max-w-[90rem] px-5 sm:px-8 lg:px-12;
+}
+
+.premium-gradient {
+  background:
+    radial-gradient(circle at 8% 18%, rgba(143, 179, 57, 0.18), transparent 30%),
+    radial-gradient(circle at 92% 12%, rgba(0, 107, 63, 0.12), transparent 28%),
+    linear-gradient(135deg, #ffffff 0%, #f7fbf3 48%, #eef6dc 130%);
+}
+
+.dark .premium-gradient {
+  background:
+    radial-gradient(circle at 8% 18%, rgba(143, 179, 57, 0.18), transparent 28%),
+    linear-gradient(135deg, #00261b 0%, #003d2b 52%, #006b3f 130%);
+}
+
+.glass-nav {
+  @apply border-b border-brand-navy/10 shadow-sm backdrop-blur-xl dark:border-white/10;
+  background-color: rgba(251, 250, 244, 0.86);
+}
+
+.dark .glass-nav {
+  background-color: rgba(0, 61, 43, 0.88);
+}
+
+.focus-ring {
+  @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold focus-visible:ring-offset-2 dark:focus-visible:ring-offset-brand-navy-dark;
+}
+
+.noise-overlay {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 54px 54px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.luxury-border {
+  @apply border border-forest-900/10 dark:border-white/10;
+}
+
+.ambient-panel {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.86), rgba(244, 234, 211, 0.42)),
+    radial-gradient(circle at 10% 10%, rgba(79, 154, 69, 0.15), transparent 28%);
+}

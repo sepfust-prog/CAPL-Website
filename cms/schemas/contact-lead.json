@@ -1,0 +1,14 @@
+{
+  "kind": "collectionType",
+  "collectionName": "contact_leads",
+  "info": { "singularName": "contact-lead", "pluralName": "contact-leads", "displayName": "Contact Lead" },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "name": { "type": "string", "required": true },
+    "email": { "type": "email", "required": true },
+    "phone": { "type": "string" },
+    "inquiryType": { "type": "string" },
+    "message": { "type": "text", "required": true },
+    "source": { "type": "string", "default": "Website" }
+  }
+}

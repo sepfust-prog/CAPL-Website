@@ -1,0 +1,51 @@
+{
+  "project": "CAPL Strapi CMS",
+  "version": "1.0.0",
+  "requiredPlugins": [
+    "upload",
+    "users-permissions",
+    "i18n"
+  ],
+  "collections": [
+    "blogs",
+    "articles",
+    "plants",
+    "solutions",
+    "team-members",
+    "esg-reports",
+    "certifications",
+    "media-gallery",
+    "testimonials",
+    "contact-leads"
+  ],
+  "singleTypes": [
+    "homepage-sections"
+  ],
+  "sharedFields": {
+    "seo": [
+      "metaTitle",
+      "metaDescription",
+      "openGraphImage",
+      "canonicalUrl"
+    ],
+    "publishing": [
+      "draftAndPublish",
+      "locale",
+      "publishedAt"
+    ]
+  },
+  "apiPermissions": {
+    "public": [
+      "find",
+      "findOne"
+    ],
+    "authenticated": [
+      "create contact-leads"
+    ]
+  },
+  "frontendEnvironment": {
+    "NEXT_PUBLIC_STRAPI_URL": "http://localhost:1337",
+    "STRAPI_API_TOKEN": "server-only read/write token for ISR and lead submission",
+    "NEXT_PUBLIC_SITE_URL": "production website URL"
+  }
+}
